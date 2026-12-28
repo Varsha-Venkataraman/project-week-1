@@ -1,6 +1,6 @@
-# Hotel Gowri Parvathi Bhavan
+# A Simple Website for a Local Restaurant
 
-A simple website for Hotel Gowri Parvathi Bhavan, a pure vegetarian restaurant in K K Nagar, Tiruchirappalli. Visitors can read about the restaurant, browse the menu, call to order, and find the location.
+A simple website for Hotel Gowri Parvathi Bhavan, a restaurant in Tamil Nadu. Visitors can read about the restaurant, browse the menu, call to order, and find the location.
 
 ## Features
 

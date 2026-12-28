@@ -19,19 +19,6 @@ A simple website for Hotel Gowri Parvathi Bhavan, a restaurant in Tamil Nadu. Vi
 - CSS
 - Google Fonts: Playwrite FR Trad and Averia Serif Libre
 
-## Run locally
-
-1. Clone this repository.
-2. Open `index.html` in a browser.
-
-You can also serve the folder with a local server, for example:
-
-```bash
-python -m http.server
-```
-
-Then visit `http://localhost:8000`.
-
 ## Live site
 
 https://parvathi-bhavan.netlify.app/
